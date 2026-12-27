@@ -19,7 +19,13 @@ to the firmware, software and AI that runs on them.
 | [6-DOF Stewart Platform](https://github.com/Danieltrofazna/6-DOF-Stewart-Platform) | Python control software |
 | Voice Command Detector | TinyML on an ESP32-WROOM-32E |
 
+## 🎮 Indie Games
 
+I also make games in Godot with GDScript.
+
+- [Snow Place Like Home](https://github.com/aleksandra0611/Snow-Place-Like-Home)
+- [Halloween Strikes Back](https://github.com/aleksandra0611/HalloweenStrikesBack)
+  
 ## 📫 Contact
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/daniel-adamcheski)
