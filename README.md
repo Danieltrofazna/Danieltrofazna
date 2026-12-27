@@ -26,4 +26,4 @@ shutdown circuit and helped with the car's screen.
 
 ## 📫 Contact
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](www.linkedin.com/in/daniel-adamcheski)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/daniel-adamcheski)
