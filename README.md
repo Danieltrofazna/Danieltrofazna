@@ -3,7 +3,7 @@
 ### Electronics Master's student at UM FERI | Embedded Systems · Hardware · TinyML
 
 I like building things that work in the real world, from PCBs
-to the firmware and software that runs on them.
+to the firmware, software and AI that runs on them.
 
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
@@ -19,10 +19,6 @@ to the firmware and software that runs on them.
 | [6-DOF Stewart Platform](https://github.com/Danieltrofazna/6-DOF-Stewart-Platform) | Python control software |
 | Voice Command Detector | TinyML on an ESP32-WROOM-32E |
 
-## 🏎️ Experience
-
-**Formula Student:** helped build a PCB for monitoring the car's
-shutdown circuit and helped with the car's screen.
 
 ## 📫 Contact
 
